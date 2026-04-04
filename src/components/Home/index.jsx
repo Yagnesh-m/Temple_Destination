@@ -13,6 +13,7 @@ const Home = () => {
     <div className="min-h-screen flex flex-col  bg-gray-100">
       <NavBar />
       <Hero />
+      
       <h1 className="text-3xl text-center mb-6 mt-6 bg-white p-4 rounded-lg shadow">Explore Temples</h1>
       <div className='px-6 grid grid-cols-1 md:grid-cols-4 gap-6 mt-8'>
         
