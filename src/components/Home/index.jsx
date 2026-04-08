@@ -21,7 +21,7 @@ const Home = () => {
           <LeftSidebar />
         </div>
         <div className="md:col-span-3 grid grid-cols-1">
-        {temples.map((temple) => (
+        {temples.slice(0, 9).map((temple) => (
           <TempleCard key={temple.id} temple={temple} />
         ))}
         </div>

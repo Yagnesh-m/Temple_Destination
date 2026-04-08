@@ -257,5 +257,124 @@ export const temples = [
       amenities: ["Stay", "Food"],
       contact: "+91 9090909090"
     }
+  },
+  {
+  id: 11,
+  name: "Badrinath Temple",
+  location: "Uttarakhand",
+  image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Badrinath_Temple.jpg",
+  specialFeatures: "Part of Char Dham pilgrimage.",
+  sthalaPuran: "Dedicated to Lord Vishnu.",
+  architecture: "Colorful Garhwali style.",
+  alankar: "Gold crown and silk clothes.",
+  prayersBenefits: "Spiritual liberation.",
+  festivals: "Badri-Kedar Festival",
+  sodashaUpcharas: "Vedic rituals",
+  prasadhas: "Dry fruits",
+  socialActivities: "Pilgrim services",
+  arjitaSeva: "Abhishek",
+  tags: ["Char Dham"],
+  sidePanel: {
+    timings: "4:30 AM - 9:00 PM",
+    pooja: "Morning & Evening Aarti",
+    amenities: ["Stay", "Guides"],
+    contact: "+91 9000000001"
   }
+},
+
+{
+  id: 12,
+  name: "Kashi Vishwanath Temple",
+  location: "Varanasi",
+  image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kashi_Vishwanath_Temple.jpg",
+  specialFeatures: "One of 12 Jyotirlingas.",
+  sthalaPuran: "Lord Shiva resides here eternally.",
+  architecture: "Gold-plated spire.",
+  alankar: "Golden decorations.",
+  prayersBenefits: "Moksha and liberation.",
+  festivals: "Mahashivratri",
+  sodashaUpcharas: "Shiva rituals",
+  prasadhas: "Bilva leaves",
+  socialActivities: "Annadanam",
+  arjitaSeva: "Rudrabhishek",
+  tags: ["Jyotirlinga"],
+  sidePanel: {
+    timings: "3:00 AM - 11:00 PM",
+    pooja: "Multiple aartis",
+    amenities: ["Security", "Shops"],
+    contact: "+91 9000000002"
+  }
+},
+
+{
+  id: 13,
+  name: "Dwarkadhish Temple",
+  location: "Gujarat",
+  image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dwarkadhish_Temple.jpg",
+  specialFeatures: "Krishna’s kingdom temple.",
+  sthalaPuran: "Built by Vajranabha.",
+  architecture: "Chalukya style.",
+  alankar: "Royal Krishna decoration.",
+  prayersBenefits: "Peace and prosperity.",
+  festivals: "Janmashtami",
+  sodashaUpcharas: "Krishna rituals",
+  prasadhas: "Makhan Mishri",
+  socialActivities: "Pilgrim support",
+  arjitaSeva: "Mangala Aarti",
+  tags: ["Krishna"],
+  sidePanel: {
+    timings: "6:00 AM - 9:30 PM",
+    pooja: "Aarti",
+    amenities: ["Parking"],
+    contact: "+91 9000000003"
+  }
+},
+
+{
+  id: 14,
+  name: "Lingaraj Temple",
+  location: "Odisha",
+  image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lingaraj_Temple.jpg",
+  specialFeatures: "Largest temple in Bhubaneswar.",
+  sthalaPuran: "Dedicated to Harihara form.",
+  architecture: "Kalinga style.",
+  alankar: "Traditional ornaments.",
+  prayersBenefits: "Removes negativity.",
+  festivals: "Shivaratri",
+  sodashaUpcharas: "Shiva rituals",
+  prasadhas: "Coconut sweets",
+  socialActivities: "Festivals",
+  arjitaSeva: "Abhishekam",
+  tags: ["Historic"],
+  sidePanel: {
+    timings: "5:00 AM - 9:00 PM",
+    pooja: "Daily pooja",
+    amenities: ["Guides"],
+    contact: "+91 9000000004"
+  }
+},
+
+{
+  id: 15,
+  name: "Sabarimala Temple",
+  location: "Kerala",
+  image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sabarimala.jpg",
+  specialFeatures: "Famous pilgrimage trek.",
+  sthalaPuran: "Dedicated to Lord Ayyappa.",
+  architecture: "Kerala style.",
+  alankar: "Simple decoration.",
+  prayersBenefits: "Discipline and devotion.",
+  festivals: "Mandala Puja",
+  sodashaUpcharas: "Ayyappa rituals",
+  prasadhas: "Aravana Payasam",
+  socialActivities: "Pilgrim camps",
+  arjitaSeva: "Darshan",
+  tags: ["Pilgrimage"],
+  sidePanel: {
+    timings: "Seasonal",
+    pooja: "Special pooja",
+    amenities: ["Medical"],
+    contact: "+91 9000000005"
+  }
+}
 ]
